@@ -9,6 +9,7 @@ anything within a 2D pane. The idea is that developers can easily swap out
 content for anything content related if they want to.
 
 ## 1. CustomInventory and the builder
+
 The `CustomInventory` is a manging class for a single Bukkit inventory that can be
 shown to an arbitrary number of players (also called _viewers_) simultaneously. It is
 updated internally in a certain interval. Inventories can be built manually
@@ -35,20 +36,27 @@ inventories. Here an overview:
 1. [**InventoryStorageLayer**]()<br/>
    This is the most important one, since it is basically representing what the player
    sees and interacts with (or leaf in a tree of content view nodes). It is a register
-   for `InventoryItem`s at specific locations.
+   for *InventoryItem*s at specific locations. It even contains a bunch of factories
+   for items, like: `fill`, `outline`, `line`, `set` and many more.
 2. [**InventoryLayerGroup**]()<br/>
    As the name suggests, it is a collection of ordered layers, that themselves are also
-   just `InventoryContentView`s. Using the layer group you can theoretically add many
+   just *InventoryContentView* instances. Using the layer group you can theoretically add
+   many
    trees of views.
 3. [**InventoryPageGroup**]()<br/>
    This is a group that automatically handles pagination based off of the (manually
    inserted) pages you give it. You can easily add, remove and handle pages. Even edit
-   everything pagination related if you want to.
+   everything pagination related if you want to. A page is also just any content view.
 4. [**InventoryDynamicPageGroup**]()<br/>
    This is a group that is somewhat similar to the _InventoryPageGroup_, in the essence
    that it is a wrapper around a page group. It automatically handles creation and
-   deletion of pages when you add or remove elements that should be visible within the 
+   deletion of pages when you add or remove elements that should be visible within the
    inventory. It provides the same and more options like a page group.
 
-With that you have an overview of the most important layers and content views. Learn 
+With that you have an overview of the most important layers and content views. Learn
 more by clicking on the different groups.
+
+### Terminology
+- **View** and **content view**<br/>
+   Content view and view are used equivalently and represent the abstract content view,
+   that acts as the content displayed in an inventory.
