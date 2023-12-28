@@ -1,6 +1,4 @@
-# Overview
-
-## Idea behind bukkit-gui
+# Idea behind bukkit-gui
 
 The idea behind bukkit-gui is to be able to easily create user interfaces that scale
 and can vary in complexity, even dynamically.<br/>
@@ -10,7 +8,7 @@ content attribute `InventoryContentView` acting as an abstract adapter that can 
 anything within a 2D pane. The idea is that developers can easily swap out
 content for anything content related if they want to.
 
-### 1. CustomInventory and the builder
+## 1. CustomInventory and the builder
 The `CustomInventory` is a manging class for a single Bukkit inventory that can be
 shown to an arbitrary number of players (also called _viewers_) simultaneously. It is
 updated internally in a certain interval. Inventories can be built manually
@@ -19,7 +17,7 @@ updated internally in a certain interval. Inventories can be built manually
 
 [**For more read here**]()
 
-### 2. InventoryItem
+## 2. InventoryItem
 
 A custom inventory also needs to contain items a viewer can interact with. For this we
 have `InventoryItem`, representing a potentially interactable item, that also
@@ -27,7 +25,7 @@ can act as an ItemStack factory.
 
 [**For more read here**]()
 
-### 3. The different groups
+## 3. The different groups
 
 As already mentioned above, a content attribute represents the head of all
 content within a custom inventory. There is a bunch of different default views
