@@ -36,8 +36,7 @@ inventories. Here an overview:
 1. [**InventoryStorageLayer**]()<br/>
    This is the most important one, since it is basically representing what the player
    sees and interacts with (or leaf in a tree of content view nodes). It is a register
-   for *InventoryItem*s at specific locations. It even contains a bunch of factories
-   for items, like: `fill`, `outline`, `line`, `set` and many more.
+   for *InventoryItem*s at specific locations.
 2. [**InventoryLayerGroup**]()<br/>
    As the name suggests, it is a collection of ordered layers, that themselves are also
    just *InventoryContentView* instances. Using the layer group you can theoretically add
@@ -57,6 +56,7 @@ With that you have an overview of the most important layers and content views. L
 more by clicking on the different groups.
 
 ### Terminology
+
 - **View** and **content view**<br/>
-   Content view and view are used equivalently and represent the abstract content view,
-   that acts as the content displayed in an inventory.
+  Content view and view are used equivalently and represent the abstract content view,
+  that acts as the content displayed in an inventory.
