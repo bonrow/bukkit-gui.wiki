@@ -1,2 +1,2 @@
-- [Home](Home.md)
-- [Overview](Overview.md)
+- [Home](Home)
+- [Overview](Overview)
