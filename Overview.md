@@ -36,24 +36,27 @@ inventories. Here an overview:
 1. [**InventoryStorageLayer**]()<br/>
    This is the most important one, since it is basically representing what the player
    sees and interacts with (or leaf in a tree of content view nodes). It is a register
-   for *InventoryItem*s at specific locations.
+   for *InventoryItem*s at specific locations.<br/>
+   _Populator: InventoryStoragePopulator_
 2. [**InventoryLayerGroup**]()<br/>
    As the name suggests, it is a collection of ordered layers, that themselves are also
    just *InventoryContentView* instances. Using the layer group you can theoretically add
-   many
-   trees of views.
+   many trees of views.<br/>
+   _Populator: InventoryLayerPopulator_
 3. [**InventoryPageGroup**]()<br/>
    This is a group that automatically handles pagination based off of the (manually
    inserted) pages you give it. You can easily add, remove and handle pages. Even edit
    everything pagination related if you want to. A page is also just any content view.
+   <br/>
+   _Populator: InventoryPagePopulator_
 4. [**InventoryDynamicPageGroup**]()<br/>
    This is a group that is somewhat similar to the _InventoryPageGroup_, in the essence
    that it is a wrapper around a page group. It automatically handles creation and
    deletion of pages when you add or remove elements that should be visible within the
-   inventory. It provides the same and more options like a page group.
+   inventory. It provides the same and more options like a page group.<br/>
+   _Populator: InventoryDynamicPagePopulator_
 
-With that you have an overview of the most important layers and content views. Learn
-more by clicking on the different groups.
+With that you have an overview of the most important layers and content views.
 
 ### Terminology
 
